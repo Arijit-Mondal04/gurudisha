@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-navy: #163247;
+  --color-navy-dark: #0F2536;
+  --color-teal: #0F766E;
+  --color-teal-dark: #0B5D56;
+  --color-amber: #F2C98A;
+  --color-amber-text: #D99B38;
+  --color-cream: #FAF9F5;
+  --color-sage: #E8F0EB;
+  --color-sage-circle: #ECEFE6;
+  --color-muted: #5A6B78;
+  --color-border: #E5E7E2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-navy);
+}
