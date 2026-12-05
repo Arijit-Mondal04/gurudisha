@@ -5,6 +5,7 @@ import { ArrowUpRight, Check, Plus, Minus } from 'lucide-react';
 const WEB3FORMS_KEY = 'ccc06bff-26f0-41d7-8716-cb3854c5e80d';
 const WHATSAPP_NUMBER = '919999999999'; // 91 + your 10-digit number
 const SERVICE_AREA = 'Belgharia & Nearby Areas';
+const SHOW_WHATSAPP = false; // Change to true whenever you're ready
 
 type RoleTab = 'parent' | 'tutor';
 
@@ -376,6 +377,7 @@ export default function App() {
               Select your role below and we’ll reach out on WhatsApp within 24 hours.
             </p>
 
+          {SHOW_WHATSAPP && (
             <div className="mt-8">
               <p className="text-xs text-muted">Prefer a conversation?</p>
               <a
@@ -387,7 +389,9 @@ export default function App() {
                 Chat on WhatsApp <ArrowUpRight className="h-4 w-4" />
               </a>
             </div>
+          )}
           </div>
+          
 
           {/* Right Form Card */}
           <div className="lg:col-span-7">
@@ -603,6 +607,7 @@ export default function App() {
 
           <div className="flex flex-col justify-between gap-4 border-t border-white/15 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center">
             <p>© 2026 GuruDisha. All rights reserved.</p>
+          {SHOW_WHATSAPP && (
             <a
               href={whatsappUrl}
               target="_blank"
@@ -611,6 +616,7 @@ export default function App() {
             >
               Chat on WhatsApp <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
+          )}
           </div>
         </div>
       </footer>
